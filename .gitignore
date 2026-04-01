@@ -1,0 +1,22 @@
+# Cloned targets (third-party code, do not commit)
+audit/targets/
+audit/official/
+
+# Build artifacts
+target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+
+# Images (not needed in report repo)
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw diff data (large)
+audit/reports/*/full.diff
+audit/reports/*/added_code.txt

@@ -1,0 +1,21 @@
+# Cloned targets (do not commit third-party code)
+targets/
+
+# Official baseline package
+official/
+
+# Generated reports with raw data
+reports/*/full.diff
+reports/*/added_code.txt
+reports/*/added_files.txt
+reports/*/removed_files.txt
+reports/*/package_json.diff
+reports/*/external_urls.txt
+reports/*/response_manip.txt
+reports/*/outbound.txt
+reports/*/permission_bypass.txt
+reports/*/eval.txt
+reports/*/obfuscation.txt
+reports/*/sensitive_access.txt
+reports/*/dns_exfil.txt
+reports/*/base64.txt
